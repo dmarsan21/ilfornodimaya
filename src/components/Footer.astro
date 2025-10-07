@@ -1,0 +1,52 @@
+---
+// Footer.astro
+const year = new Date().getFullYear();
+---
+
+<footer class="bg-[#fdf7f2] text-[#5c3a21] border-t border-[#e6d9c7] mt-0">
+  <div class="max-w-7xl mx-auto px-6 py-8 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-y-6 gap-x-8 text-sm">
+    <!-- Contacto -->
+    <div class="space-y-2">
+      <h2 class="text-base font-semibold">Contacto</h2>
+      <p>📍 Calle 12 D sur #10302, Col. Granjas San Isidro, Puebla, Pue.</p>
+      <p>📞 (222) 123-4567</p>
+      <p>✉️ contacto@ilfornodimaya.com</p>
+    </div>
+
+    <!-- Enlaces -->
+    <div class="space-y-2">
+      <h2 class="text-base font-semibold">Enlaces</h2>
+      <ul class="space-y-1">
+        <li><a href="/" class="hover:text-[#a65f3e]">Inicio</a></li>
+        <li><a href="/menu" class="hover:text-[#a65f3e]">Menú</a></li>
+        <li><a href="/nosotros" class="hover:text-[#a65f3e]">Nosotros</a></li>
+        <li><a href="/contacto" class="hover:text-[#a65f3e]">Contacto</a></li>
+      </ul>
+    </div>
+
+    <!-- Eventos -->
+    <div class="space-y-2">
+      <h2 class="text-base font-semibold">Eventos</h2>
+      <ul class="space-y-1">
+        <li><a href="/eventos" class="hover:text-[#a65f3e]">Próximos eventos</a></li>
+        <li><a href="/eventos#galeria" class="hover:text-[#a65f3e]">Galería</a></li>
+        <li><a href="/eventos#reservaciones" class="hover:text-[#a65f3e]">Reservaciones</a></li>
+      </ul>
+    </div>
+
+    <!-- Redes sociales -->
+    <div class="space-y-2">
+      <h2 class="text-base font-semibold">Síguenos</h2>
+      <div class="flex space-x-4 text-xl">
+        <a href="#" aria-label="Facebook" class="hover:text-[#a65f3e]">📘</a>
+        <a href="#" aria-label="Twitter" class="hover:text-[#a65f3e]">🐦</a>
+        <a href="#" aria-label="Instagram" class="hover:text-[#a65f3e]">📸</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Línea inferior -->
+  <div class="text-center text-xs py-4 bg-[#fdf7f2] border-t border-[#e6d9c7]">
+    &copy; {year} Il forno di Maya. Todos los derechos reservados. | Diseñado por <a href="https://daviddevmx.com/" target="_blank">DEVMARSAN</a>
+  </div>
+</footer>

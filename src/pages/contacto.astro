@@ -1,0 +1,17 @@
+---
+import Layout from "../layouts/Layout.astro";
+
+import Hero from "../components/contacto/Hero.astro";
+import Mapa from "../components/contacto/Mapa.astro";
+---
+
+<Layout>
+  <Hero 
+    title="¿Tienes algo que contarnos?"
+    subtitle="Pedidos especiales, eventos familiares o simplemente un saludo. ¡Nos encantará leerte!"
+    image="/images/hero-contacto.png"
+    chefImage="/images/chef-contacto.png"
+    overlay={true}
+  />
+  <Mapa />
+</Layout>

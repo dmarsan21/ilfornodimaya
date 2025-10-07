@@ -1,0 +1,42 @@
+---
+const pizzas = [
+  {
+    nombre: "Pasta al Burro",
+    descripcion: "Pasta salteado a la mantequilla y ajo, queso parmesano y una tosta al ajo (250 gm).",
+    precio: 100.00,
+    imagen: "/images/pastas/burro.png"
+  },
+  {
+    nombre: "Pasta Alfredo",
+    descripcion: "Pasta salteada en mantequilla y salsa Alfredo acompañado con una tosta al ajo (250 g).",
+    precio: 110,
+    imagen: "/images/pastas/alfredo.png"
+  },
+  {
+    nombre: "Pasta Carbonara",
+    descripcion: "Pasta salteada en una salsa carbonara, trozos de tocino, queso parmesano y una tosta al ajo (250 gm).",
+    precio: 150,
+    imagen: "/images/pastas/carbonara.png"
+  }
+];
+---
+
+<section class="py-12 px-6 bg-neutral-50">
+  <h2 class="text-3xl font-bold text-center text-[#6B2D1A] italic mb-8">Deliciosas Pastas</h2>
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+    {pizzas.map((pizza) => (
+      <div class="flex flex-col items-center bg-white rounded-xl shadow-md p-6 hover:scale-[1.02] transition">
+        <img
+          src={pizza.imagen}
+          alt={`Pizza ${pizza.nombre}`}
+          class="w-56 h-56 object-contain mb-4"
+        />
+        <div class="bg-[#A8432E] text-white px-4 py-1 rounded-full text-sm font-bold mb-2">
+          {pizza.nombre}
+        </div>
+        <p class="text-neutral-700 text-center text-sm mb-2">{pizza.descripcion}</p>
+        <p class="text-[#6B2D1A] font-bold text-lg">${pizza.precio}</p>
+      </div>
+    ))}
+  </div>
+</section>

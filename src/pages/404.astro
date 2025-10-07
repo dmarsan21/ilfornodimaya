@@ -1,0 +1,56 @@
+---
+import '../styles/global.css';
+---
+
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Página no encontrada | Il Forno di Maya</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body class="bg-orange-50 text-gray-800 min-h-screen flex items-center justify-center px-4 py-6">
+    <main class="w-full max-w-6xl">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center justify-center">
+
+        <!-- Columna izquierda: Chef -->
+        <div class="flex justify-center">
+          <img 
+            src="/images/chef-404.png" 
+            alt="Chef con pizza quemada" 
+            class="w-64 md:w-80 lg:w-96 drop-shadow-lg max-w-full" 
+            width="384" height="216"
+            loading="lazy"
+          />
+        </div>
+
+        <!-- Columna derecha: Texto -->
+        <div class="flex flex-col items-center md:items-start text-center md:text-left gap-6">
+          <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight text-red-800 leading-tight">
+            404 — Esta pizza se nos pasó de cocción 🍕🔥
+          </h1>
+          <p class="text-lg md:text-xl text-gray-700 leading-relaxed max-w-md">
+            Parece que esta página se quemó en el horno. Pero no te preocupes, tenemos muchas otras delicias esperándote.
+          </p>
+
+          <div class="flex flex-col sm:flex-row gap-4 w-full sm:w-auto justify-center md:justify-start">
+            <div class="flex justify-center md:justify-start">
+              <a
+                href="/"
+                class="inline-block bg-amber-800 text-white text-lg md:text-xl px-6 py-4 rounded-xl font-semibold shadow-md hover:bg-amber-900 hover:scale-[1.03] transition-all duration-300"
+              >
+                Ir al inicio
+              </a>
+            </div>
+
+            <a
+              href="/menu"
+              class="inline-flex items-center justify-center px-6 py-4 text-lg md:text-xl font-semibold text-white bg-[#A66A45] rounded-xl shadow-md transition-all duration-300 hover:bg-[#7B4A2A] hover:scale-[1.03]"
+            >
+              Ver el menú
+            </a>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

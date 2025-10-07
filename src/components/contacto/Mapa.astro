@@ -1,0 +1,37 @@
+---
+// ContactMap.astro
+const mapSrc = "https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3772.753369444121!2d-98.2168629!3d18.9864965!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMTjCsDU5JzExLjQiTiA5OMKwMTMnMDAuNyJX!5e0!3m2!1ses-419!2smx!4v1759814315377!5m2!1ses-419!2smx";
+---
+
+<section class="mt-16 px-4 md:px-8 lg:px-16 text-center">
+  <h2 class="text-2xl font-bold text-red-800 mb-2">Nuestra sucursal</h2>
+  <p class="text-gray-700 mb-6">Ven por tu pizza favorita. ¡Aquí te esperamos!</p>
+
+  <div class="w-full h-[300px] md:h-[400px] rounded-lg overflow-hidden shadow-lg">
+    <iframe
+      src={mapSrc}
+      width="100%"
+      height="100%"
+      allowfullscreen
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"
+      class="border-0 w-full h-full"
+      title="Ubicación Il Forno di Maya"
+    ></iframe>
+  </div>
+</section>
+
+<section class="mt-12 mb-6 px-4 md:px-8 lg:px-16 text-center text-gray-800">
+  <h2 class="text-xl font-semibold text-red-800 mb-4">Información de contacto</h2>
+  <ul class="space-y-2 text-base">
+    <li>
+      📍 <strong>Dirección:</strong> Calle 12 D sur #10302, Col. Granjas San Isidro, Puebla, Pue.
+    </li>
+    <li>
+      📞 <strong>Teléfono:</strong> <a href="tel:+522221234567" class="text-green-700 hover:underline">+52 222 123 4567</a>
+    </li>
+    <li>
+      🕒 <strong>Horarios:</strong> Lunes a Domingo, 12:00 p.m. – 10:00 p.m.
+    </li>
+  </ul>
+</section>

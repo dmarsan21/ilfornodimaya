@@ -1,0 +1,27 @@
+---
+import Hero from "../components/menu/Hero.astro";
+import MenuPasta from "../components/menu/MenuPasta.astro";
+import MenuPizza from "../components/menu/MenuPizza.astro";
+import PromoBanner from "../components/menu/PromoBanner.astro";
+import Layout from "../layouts/Layout.astro";
+
+
+---
+
+<Layout>
+  <Hero
+    titulo="Descubre nuestras pizzas artesanales"
+    subtitulo="Hechas con pasión, servidas con sabor"
+    ctaTexto="Ordena por WhatsApp"
+    ctaEnlace="https://api.whatsapp.com/send?phone=5212284071949"
+    imagenFondo="/images/hero-pizza.png"
+  />
+  <MenuPizza />
+  <MenuPasta />
+  <PromoBanner
+  izquierda="/images/promos/2x1.png"
+  derecha="/images/promos/pastapromo.png"
+  altIzquierda="Promo 2 Pizzas por $200"
+  altDerecha="Promo Pizza + Pasta por $250"
+/>
+</Layout>

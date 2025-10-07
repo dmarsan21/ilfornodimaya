@@ -1,0 +1,45 @@
+---
+// Props
+const { title, subtitle, image, chefImage, overlay = true } = Astro.props;
+---
+
+<section
+  class="relative w-full h-[60vh] flex items-center justify-center bg-cover bg-center overflow-hidden"
+  style={`background-image: url('${image}')`}
+>
+  <div class="absolute inset-0 bg-black/10"></div>
+
+  <div class="relative z-10 w-full h-full max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 items-center gap-8 text-white">
+
+    <!-- Chef Column -->
+    <div class="flex justify-center items-center h-full overflow-hidden">
+      <img
+        src={chefImage}
+        alt="Chef Il Forno"
+        class="max-h-full w-auto object-contain"
+      />
+    </div>
+
+    <!-- Text Column -->
+<div class="relative h-full flex flex-col justify-center text-left overflow-hidden">
+  <!-- <div class="absolute inset-0 h-full w-full bg-black/40"></div> -->
+
+  <div class="relative z-10 px-6 py-4">
+    <h1 class="text-4xl md:text-6xl font-bold mb-4">
+      {title}
+    </h1>
+    <p class="text-lg md:text-xl mb-6">
+      {subtitle}
+    </p>
+    <a
+      href="#"
+      class="inline-block bg-[#25D366] hover:bg-[#1DA851] text-white text-base md:text-lg px-6 py-2.5 rounded-md font-semibold shadow transition duration-200"
+      style="max-width: max-content;"
+    >
+      Escríbenos
+    </a>
+  </div>
+</div>
+
+  </div>
+</section>

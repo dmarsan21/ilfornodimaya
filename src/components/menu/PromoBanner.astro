@@ -1,0 +1,24 @@
+---
+interface Props {
+  izquierda: string;
+  derecha: string;
+  altIzquierda?: string;
+  altDerecha?: string;
+  ancho?: string; // opcional: controla el ancho máximo de cada imagen
+}
+
+const {
+  izquierda,
+  derecha,
+  altIzquierda = "Promoción izquierda",
+  altDerecha = "Promoción derecha",
+  ancho = "max-w-md"
+} = Astro.props;
+---
+
+<section class="py-12 px-6 bg-[#FDF4E3]">
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center justify-center">
+    <img src={izquierda} alt={altIzquierda} class={`w-full ${ancho} mx-auto rounded-xl shadow-md`} loading="lazy" />
+    <img src={derecha} alt={altDerecha} class={`w-full ${ancho} mx-auto rounded-xl shadow-md`} loading="lazy" />
+  </div>
+</section>

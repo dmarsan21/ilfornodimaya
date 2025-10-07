@@ -1,0 +1,60 @@
+---
+const pizzas = [
+  {
+    nombre: "Solo queso",
+    descripcion: "Deliciosa pizza de 35 cm cocida en horno de piedra elaborada con una mezcla de quesos, salsa Italiana.",
+    precio: 130.00,
+    imagen: "/images/pizzas/soloqueso.png"
+  },
+  {
+    nombre: "Pepperoni",
+    descripcion: "Deliciosa pizza de 35 cm cocida en horno de piedra elaborada con una mezcla de quesos, salsa Italiana y pepperoni",
+    precio: 150,
+    imagen: "/images/pizzas/pepperoni.png"
+  },
+  {
+    nombre: "Clasica Hawaiana",
+    descripcion: "Deliciosa pizza de 35 cm cocida en horno de piedra elaborada con una mezcla de quesos, salsa Italiana, jamón y piña",
+    precio: 150,
+    imagen: "/images/pizzas/hawaiana.png"
+  },
+  {
+    nombre: "Vegetariana",
+    descripcion: "Deliciosa pizza de 35 cm cocida en horno de piedra elaborada con una mezcla de quesos, salsa Italiana, pimiento morrón, champiñon, cebolla morada, y aceituna.",
+    precio: 150,
+    imagen: "/images/pizzas/vegetariana.png"
+  },
+  {
+    nombre: "Dúo",
+    descripcion: "Deliciosa pizza de 35 cm cocida en horno de piedra elaborada con una mezcla de quesos, salsa Italiana. Elije la mitad a tu gusto.",
+    precio: 150,
+    imagen: "/images/pizzas/duo.png"
+  },
+  {
+    nombre: "Pepperoni doble",
+    descripcion: "Deliciosa pizza de 35 cm cocida en horno de piedra elaborada con una mezcla de quesos, salsa Italiana y 50 rebanadas de pepperoni.",
+    precio: 180,
+    imagen: "/images/pizzas/pepperonidoble.png"
+  },
+];
+---
+
+<section class="py-12 px-6 bg-neutral-50">
+  <h2 class="text-3xl font-bold text-center text-[#6B2D1A] italic mb-8">Pizzas artesanales</h2>
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+    {pizzas.map((pizza) => (
+      <div class="flex flex-col items-center bg-white rounded-xl shadow-md p-6 hover:scale-[1.02] transition">
+        <img
+          src={pizza.imagen}
+          alt={`Pizza ${pizza.nombre}`}
+          class="w-56 h-56 object-contain mb-4"
+        />
+        <div class="bg-[#A8432E] text-white px-4 py-1 rounded-full text-sm font-bold mb-2">
+          {pizza.nombre}
+        </div>
+        <p class="text-neutral-700 text-center text-sm mb-2">{pizza.descripcion}</p>
+        <p class="text-[#6B2D1A] font-bold text-lg">${pizza.precio}</p>
+      </div>
+    ))}
+  </div>
+</section>
