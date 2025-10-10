@@ -1,4 +1,5 @@
 ---
+import { Icon } from 'astro-icon/components';
 // Footer.astro
 const year = new Date().getFullYear();
 ---
@@ -38,9 +39,16 @@ const year = new Date().getFullYear();
     <div class="space-y-2">
       <h2 class="text-base font-semibold">Síguenos</h2>
       <div class="flex space-x-4 text-xl">
-        <a href="#" aria-label="Facebook" class="hover:text-[#a65f3e]">📘</a>
-        <a href="#" aria-label="Twitter" class="hover:text-[#a65f3e]">🐦</a>
-        <a href="#" aria-label="Instagram" class="hover:text-[#a65f3e]">📸</a>
+        <a href="#" target="_blank" aria-label="Facebook" class="hover:opacity-80">
+          <Icon name="mdi:facebook" class="w-6 h-6 hover:text-[#a65f3e] transition" />
+          <!-- <img src="/icons/facebook.svg" alt="Facebook" class="h-5" /> -->
+        </a>
+        <a href="#" target="_blank" aria-label="Instagram" class="hover:opacity-80">
+          <Icon name="mdi:instagram" class="w-6 h-6 hover:text-[#a65f3e] transition" />
+        </a>
+        <a href="#" target="_blank" aria-label="WhatsApp" class="hover:opacity-80">
+          <Icon name="mdi:whatsapp" class="w-6 h-6 hover:text-[#F57C00] transition" />
+        </a>        
       </div>
     </div>
   </div>
