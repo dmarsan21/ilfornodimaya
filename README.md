@@ -1,46 +1,67 @@
-# Astro Starter Kit: Basics
+# 🍕 Il Forno di Maya
 
-```sh
-pnpm create astro@latest -- --template basics
+Sitio institucional para una pizzería artesanal en Puebla, desarrollado con Astro y Tailwind. Refleja la identidad cálida, juguetona y profesional del negocio, con componentes reutilizables, diseño responsivo.
+
+---
+
+## ✨ Características
+
+- Diseño modular con **Astro + Tailwind**
+- Páginas personalizadas: galería, contacto, y una 404 ilustrada
+- Adaptación editorial y visual según la misión del cliente
+- Contenido e interacción responsiva para móviles y escritorio
+
+---
+
+## 🚀 Instalación
+
+```bash
+pnpm install
+pnpm dev
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+---
 
-## 🚀 Project Structure
+## 🧞 Comandos
 
-Inside of your Astro project, you'll see the following folders and files:
+Todos los comandos se ejecutan desde la raíz del proyecto, en una terminal:
 
-```text
-/
-├── public/
-│   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
-└── package.json
-```
-
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
-
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
+| Comando                   | Acción                                           |
 | :------------------------ | :----------------------------------------------- |
-| `pnpm install`             | Installs dependencies                            |
-| `pnpm dev`             | Starts local dev server at `localhost:4321`      |
-| `pnpm build`           | Build your production site to `./dist/`          |
-| `pnpm preview`         | Preview your build locally, before deploying     |
-| `pnpm astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `pnpm astro -- --help` | Get help using the Astro CLI                     |
+| `pnpm install`            | Instala las dependencias                         |
+| `pnpm dev`                | Inicia el servidor local en `localhost:4321`     |
+| `pnpm build`              | Compila el sitio para producción en `./dist/`    |
+| `pnpm preview`            | Previsualiza el sitio compilado localmente       |
+| `pnpm astro ...`          | Ejecuta comandos CLI como `astro add`, `astro check` |
+| `pnpm astro -- --help`    | Muestra ayuda para usar Astro CLI                |
 
-## 👀 Want to learn more?
+---
 
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+## 🌐 Despliegue
+
+Para clonar y desplegar:
+
+```bash
+git clone https://github.com/dmarsan21/ilforno.git
+```
+
+Configura variables de entorno si es necesario y vincula el repositorio en Netlify.
+
+---
+
+## 🧑‍🍳 Autor
+
+- **Diseño y desarrollo:** DEVMARSAN 
+- **Stack:** Astro, Tailwind, Vite
+
+---
+
+## 📄 Licencia
+
+Este proyecto está bajo la licencia MIT. Puedes modificarlo y adaptarlo libremente, respetando los créditos correspondientes.
+
+---
+
+
+> *“La pizza no solo se hornea, se cuenta.”*  
+> — Il Forno di Maya
