@@ -45,7 +45,7 @@ Para clonar y desplegar:
 git clone https://github.com/dmarsan21/ilforno.git
 ```
 
-Configura variables de entorno si es necesario y vincula el repositorio en Netlify.
+Configura variables de entorno si es necesario y vincula el repositorio.
 
 ---
 
