@@ -1,13 +1,10 @@
 ---
-// Hero.astro
-const title = "El sabor de Italia en cada bocado";
-const subtitle = "Pizzas artesanales, pastas frescas y el toque de la casa.";
-const ctaText = "Ver menú";
-const ctaLink = "/menu";
+import { Image } from 'astro:assets';
+import chefIlforno from '../assets/images/chef-ilforno.png';
 ---
 
 <section
-  class="relative bg-[#fdf7f2] text-[#5c3a21] min-h-[50vh] flex items-center justify-center bg-[url('../images/ilforno-fondo.png')] bg-contain bg-repeat bg-center"
+  class="relative bg-[#fdf7f2] text-[#5c3a21] min-h-[50vh] flex items-center justify-center bg-[url('/images/ilforno-fondo.webp')] bg-contain bg-repeat bg-center"
 >
   <!-- Overlay para suavizar -->
   <div class="absolute inset-0 bg-[#fdf7f2]/70"></div>
@@ -16,28 +13,31 @@ const ctaLink = "/menu";
   <div class="relative z-10 max-w-6xl mx-auto px-6 pt-4 pb-10 grid grid-cols-1 md:grid-cols-2 items-center gap-4 md:gap-8">
     <!-- Imagen del chef con animación -->
     <div class="flex justify-center animate-fade-in-scale">
-      <img
-        src="../images/chef-ilforno.png"
+      <Image 
+        src={chefIlforno}
         alt="Chef preparando pizza"
         class="w-72 md:w-96 h-auto"
         loading="lazy"
+        width={384}
+        height={512}
+        format="webp"
       />
     </div>
 
     <!-- Texto y botón -->
     <div class="text-center md:text-left space-y-4">
       <h1 class="text-3xl md:text-5xl font-serif font-bold">
-        {title}
+        El sabor de Italia en cada bocado
       </h1>
       <p class="text-base md:text-xl">
-        {subtitle}
+        Pizzas artesanales, pastas frescas y el toque de la casa.
       </p>
       <div class="pt-4">
         <a
-          href={ctaLink}
+          href="/menu"
           class="inline-block bg-[#a65f3e] text-white px-6 py-3 rounded-full text-lg font-medium hover:bg-[#8c4d2f] transition-colors"
         >
-          {ctaText}
+          Ver menú
         </a>
       </div>
     </div>

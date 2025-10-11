@@ -1,10 +1,13 @@
 ---
+import { Image } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+
 interface Props {
-  izquierda: string;
-  derecha: string;
+  izquierda: ImageMetadata;
+  derecha: ImageMetadata;
   altIzquierda?: string;
   altDerecha?: string;
-  ancho?: string; // opcional: controla el ancho máximo de cada imagen
+  ancho?: string;
 }
 
 const {
@@ -18,7 +21,19 @@ const {
 
 <section class="py-12 px-6 bg-[#FDF4E3]">
   <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center justify-center">
-    <img src={izquierda} alt={altIzquierda} class={`w-full ${ancho} mx-auto rounded-xl shadow-md`} loading="lazy" />
-    <img src={derecha} alt={altDerecha} class={`w-full ${ancho} mx-auto rounded-xl shadow-md`} loading="lazy" />
+    <Image
+      src={izquierda}
+      alt={altIzquierda}
+      class={`w-full ${ancho} mx-auto rounded-xl shadow-md`}
+      loading="lazy"
+      format="webp"
+    />
+    <Image
+      src={derecha}
+      alt={altDerecha}
+      class={`w-full ${ancho} mx-auto rounded-xl shadow-md`}
+      loading="lazy"
+      format="webp"
+    />
   </div>
 </section>

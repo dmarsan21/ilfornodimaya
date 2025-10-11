@@ -1,17 +1,24 @@
 ---
-
+import { Image } from "astro:assets";
+import pizzaImage from '../assets/images/pizza-bienvenida.png';
 ---
 
 <section class="bg-[#fff8f2] text-[#5c3a21] py-10 px-6">
   <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 items-center gap-6">
     <!-- Imagen decorativa sin tarjeta -->
     <div class="flex justify-center">
-      <img
-        src="/images/pizza-bienvenida.png"
+      <Image 
+        src={pizzaImage}
         alt="Pizza artesanal de Ilforno di Maya"
         class="w-full max-w-md md:max-w-lg object-cover"
         loading="lazy"
       />
+      <!-- <img
+        src="/images/pizza-bienvenida.png"
+        alt="Pizza artesanal de Ilforno di Maya"
+        class="w-full max-w-md md:max-w-lg object-cover"
+        loading="lazy"
+      /> -->
     </div>
 
     <!-- Texto institucional -->

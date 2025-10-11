@@ -5,7 +5,10 @@ import MenuPizza from "../components/menu/MenuPizza.astro";
 import PromoBanner from "../components/menu/PromoBanner.astro";
 import Layout from "../layouts/Layout.astro";
 
+import heroPizza from "../assets/images/hero-pizza.png";
 
+import promoIzquierda from "../assets/images/promos/2x1.png";
+import promoDerecha from "../assets/images/promos/pastapromo.png";
 ---
 
 <Layout>
@@ -13,15 +16,15 @@ import Layout from "../layouts/Layout.astro";
     titulo="Descubre nuestras pizzas artesanales"
     subtitulo="Hechas con pasión, servidas con sabor"
     ctaTexto="Ordena por WhatsApp"
-    ctaEnlace="https://api.whatsapp.com/send?phone=5212284071949"
-    imagenFondo="/images/hero-pizza.png"
+    ctaEnlace="https://api.whatsapp.com/send?phone=5210000000000"
+    imagenFondo={heroPizza}
   />
   <MenuPizza />
   <MenuPasta />
   <PromoBanner
-  izquierda="/images/promos/2x1.png"
-  derecha="/images/promos/pastapromo.png"
-  altIzquierda="Promo 2 Pizzas por $200"
-  altDerecha="Promo Pizza + Pasta por $250"
-/>
+    izquierda={promoIzquierda}
+    derecha={promoDerecha}
+    altIzquierda="Promo 2 Pizzas por $200"
+    altDerecha="Promo Pizza + Pasta por $250"
+  />
 </Layout>

@@ -1,17 +1,31 @@
 ---
+import { Image } from 'astro:assets';
 const { titulo, subtitulo, ctaTexto, ctaEnlace, imagenFondo } = Astro.props;
 ---
 
-<section
-  class="relative w-full h-[80vh] pt-16 flex items-center justify-center text-center bg-cover bg-center"
-  style={`background-image: url(${imagenFondo});`}>
-  <div class="bg-black/50 absolute inset-0"></div>
+<section class="relative w-full h-[80vh] pt-16 flex items-center justify-center text-center overflow-hidden">
+  <Image
+    src={imagenFondo}
+    alt="Imagen de fondo de eventos"
+    class="absolute inset-0 w-full h-full object-cover z-0"
+    loading="lazy"
+    format="webp"
+  />
+  <div class="bg-black/50 absolute inset-0 z-0"></div>
   <div class="relative z-10 text-white px-6 max-w-3xl">
-    <h1 class="text-4xl md:text-6xl font-bold mb-4">{titulo || "El sabor de Italia en cada rebanada"}</h1>
-    <p class="text-lg md:text-xl mb-6">{subtitulo || "Pizzas artesanales, ingredientes frescos y tradición familiar"}</p>
-    <a href={ctaEnlace || "https://api.whatsapp.com/send?phone=5212284071949"} target="_blank" rel="noopener noreferrer"
-       class="inline-block bg-[#25D366] hover:bg-[#1DA851] text-white px-6 py-3 rounded-xl font-semibold shadow-md transition">
-      {ctaTexto || "Haz tu pedido ahora"}
+    <h1 class="text-4xl md:text-6xl font-bold mb-4">
+      {titulo || "Eventos especiales para compartir"}
+    </h1>
+    <p class="text-lg md:text-xl mb-6">
+      {subtitulo || "Celebra con nosotros momentos inolvidables"}
+    </p>
+    <a
+      href={ctaEnlace || "https://api.whatsapp.com/send?phone=5212284071949"}
+      target="_blank"
+      rel="noopener noreferrer"
+      class="inline-block bg-[#25D366] hover:bg-[#1DA851] text-white px-6 py-3 rounded-xl font-semibold shadow-md transition"
+    >
+      {ctaTexto || "Reserva tu evento"}
     </a>
   </div>
 </section>

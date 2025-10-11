@@ -1,40 +1,50 @@
 ---
+import { Image } from 'astro:assets';
+
+// Importación de imágenes locales desde src/assets/images/pizzas
+import soloqueso from '../../assets/images/pizzas/soloqueso.png';
+import pepperoni from '../../assets/images/pizzas/pepperoni.png';
+import hawaiana from '../../assets/images/pizzas/hawaiana.png';
+import vegetariana from '../../assets/images/pizzas/vegetariana.png';
+import duo from '../../assets/images/pizzas/duo.png';
+import pepperonidoble from '../../assets/images/pizzas/pepperonidoble.png';
+
 const pizzas = [
   {
     nombre: "Solo queso",
     descripcion: "Deliciosa pizza de 35 cm cocida en horno de piedra elaborada con una mezcla de quesos, salsa Italiana.",
     precio: 130.00,
-    imagen: "/images/pizzas/soloqueso.png"
+    imagen: soloqueso
   },
   {
     nombre: "Pepperoni",
     descripcion: "Deliciosa pizza de 35 cm cocida en horno de piedra elaborada con una mezcla de quesos, salsa Italiana y pepperoni",
     precio: 150,
-    imagen: "/images/pizzas/pepperoni.png"
+    imagen: pepperoni
   },
   {
     nombre: "Clasica Hawaiana",
     descripcion: "Deliciosa pizza de 35 cm cocida en horno de piedra elaborada con una mezcla de quesos, salsa Italiana, jamón y piña",
     precio: 150,
-    imagen: "/images/pizzas/hawaiana.png"
+    imagen: hawaiana
   },
   {
     nombre: "Vegetariana",
-    descripcion: "Deliciosa pizza de 35 cm cocida en horno de piedra elaborada con una mezcla de quesos, salsa Italiana, pimiento morrón, champiñon, cebolla morada, y aceituna.",
+    descripcion: "Deliciosa pizza de 35 cm cocida en horno de piedra elaborada con una mezcla de quesos, salsa Italiana, pimiento morrón, champiñón, cebolla morada, y aceituna.",
     precio: 150,
-    imagen: "/images/pizzas/vegetariana.png"
+    imagen: vegetariana
   },
   {
     nombre: "Dúo",
     descripcion: "Deliciosa pizza de 35 cm cocida en horno de piedra elaborada con una mezcla de quesos, salsa Italiana. Elije la mitad a tu gusto.",
     precio: 150,
-    imagen: "/images/pizzas/duo.png"
+    imagen: duo
   },
   {
     nombre: "Pepperoni doble",
     descripcion: "Deliciosa pizza de 35 cm cocida en horno de piedra elaborada con una mezcla de quesos, salsa Italiana y 50 rebanadas de pepperoni.",
     precio: 180,
-    imagen: "/images/pizzas/pepperonidoble.png"
+    imagen: pepperonidoble
   },
 ];
 ---
@@ -44,10 +54,12 @@ const pizzas = [
   <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
     {pizzas.map((pizza) => (
       <div class="flex flex-col items-center bg-white rounded-xl shadow-md p-6 hover:scale-[1.02] transition">
-        <img
+        <Image
           src={pizza.imagen}
           alt={`Pizza ${pizza.nombre}`}
           class="w-56 h-56 object-contain mb-4"
+          loading="lazy"
+          format="webp"
         />
         <div class="bg-[#A8432E] text-white px-4 py-1 rounded-full text-sm font-bold mb-2">
           {pizza.nombre}
